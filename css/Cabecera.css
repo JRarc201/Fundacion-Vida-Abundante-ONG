@@ -1,0 +1,333 @@
+﻿.descripcion{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5%;
+    padding-top: 130px;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.descripcion h1{
+    font-size: 50px;
+    text-align: center;
+    margin: 0;
+    padding-top: 10px;
+    color: #2A2A8F;
+    font-family: 'Fraunces', serif;
+}
+
+.descripcion p {
+    padding: 20px 20%;
+    text-align: center;
+    font-size: 22px;
+    white-space: normal;
+    font-family:'Nunito Sans', sans-serif;
+}
+
+.descripcion img {
+    height: 300px;
+}
+
+iframe{
+    width: 90%;
+    height: 500px;
+}
+
+@media screen and (max-width: 768px) {
+    .descripcion{
+        gap: 2px;
+    }
+    
+    .descripcion p{
+        font-size: 18px;
+        margin: 0;
+        text-align: center;
+        padding: 20px 6%;
+    }
+    
+}
+
+.objetivos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: linear-gradient(135deg, #1f2d5c 0%, #2f4090 55%, #3b3b98 100%);
+    padding: 0 50px;
+    padding-bottom: 60px;
+}
+
+.objetivos h2 {
+    font-size: 60px;
+    color: #fff;
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+}
+ 
+.objetivo-general{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+.objetivo-general img{
+    width: 200px;
+}
+
+.objetivo-general p{
+    font-size: 20px;
+    padding: 0 27%;
+    text-align: center;
+    font-family:'Nunito Sans', sans-serif;
+    font-weight: 500;
+    color: #fff;
+}
+
+.objetivos-especificos h2{
+    text-align: center;
+}
+
+.objetivos-lista{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 20%;
+
+}
+
+.item-objetivo{
+    padding: 0 5%;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.item-objetivo p{
+    margin: 0;
+    color: #fff;
+    font-size: 20px;
+    font-family:'Nunito Sans', sans-serif;
+}
+
+.icon-objetivo{
+    width: 80px;
+    height: 80px;
+    flex: 0 0 80px;
+    box-sizing: border-box;
+    object-fit: contain;
+    padding: 16px;
+    border-radius: 20px;
+    background: #D4541C;
+}
+
+.objetivo2 .icon-objetivo,
+.objetivo6 .icon-objetivo{
+    background: #2F4090;
+}
+
+.objetivo3 .icon-objetivo,
+.objetivo7 .icon-objetivo{
+    background: #2F7D57;
+}
+
+.objetivo4 .icon-objetivo,
+.objetivo8 .icon-objetivo{
+    background: #A86A1B;
+}
+
+
+
+@media screen and (max-width: 860px){
+    .objetivo-general{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .objetivo-general p{
+        padding: 0 5%;
+    }
+
+    .objetivos-lista{
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        padding: 0 4%;
+    }
+
+    .item-objetivo{
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 0;
+        text-align: left;
+    }
+
+    .item-objetivo p{
+        text-align: left;
+        width: auto;
+        font-size: 18px;
+    }
+
+    .item-objetivo img{
+        height: 72px;
+        width: 72px;
+        flex: 0 0 72px;
+        padding: 14px;
+        border-radius: 18px;
+    }
+}
+.principios-div{
+    background-color: #fff;
+}
+
+.pv-div{
+    text-align: center;
+}
+
+.principios-div h2{
+    color: black;
+    font-size: 40px;
+}
+
+.valores{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.valores h1{
+    font-size: 60px;
+    text-align: center;
+}
+
+#principios{
+    color: black;
+    text-align: center;
+    font-size: 16px;
+}
+
+#nuestrosObjetivo{
+    margin: 0;
+    padding: 30px;
+    background: #fff1ea;
+    color: transparent;
+}
+
+#redes{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    outline: none;
+    padding-top: 20px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    
+}
+
+.divRed{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 7px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #000000;
+    padding: 10px 20px;
+    transition-duration: 500ms;
+}
+
+#iconred{
+    height: 60px;
+    transition-duration: 100ms;
+}
+
+#Facebook{
+    transition-duration: 300ms;
+    border-radius: 15px;
+
+    &:hover{
+        outline: 2px solid #1877F2;
+        border-radius: 30px;
+        background-color: #1876f249;
+    }
+}
+
+#Instagram{
+    transition-duration: 300ms;
+    border-radius: 15px;
+    &:hover{
+        outline: 2px solid #C20097;
+        border-radius: 35px;
+        background-color: #c2009849;
+    }
+}
+
+#TikTok{
+    transition-duration: 300ms;
+    border-radius: 15px;
+        &:hover{
+            outline: 2px solid #24F6FA;
+            border-radius: 35px;
+            background-color: #24f6fa49;
+    }
+}
+
+#Youtube{
+    transition-duration: 300ms;
+    border-radius: 15px;
+        &:hover{
+            outline: 2px solid #FF0000;
+            border-radius: 35px;
+            background-color: #ff000049;
+    }
+}
+
+
+@media screen and (max-width: 1094px) {
+    #redes{
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 921px) {
+    #redes{
+        display: grid;
+        grid-template-columns: 200px 200px;
+    }
+
+    #Facebook{
+        outline: 2px solid #1877F2;
+        border-radius: 35px;
+    }
+
+    #Instagram{
+        outline: 2px solid #C20097;
+        border-radius: 35px;
+    }
+
+    #TikTok{
+        outline: 2px solid #24F6FA;
+        border-radius: 35px;
+    }
+
+    #Youtube{
+        outline: 2px solid #FF0000;
+        border-radius: 35px;
+    }
+}
+
+@media screen and (max-width: 445px) {
+    #redes{
+        display: grid;
+        grid-template-columns: 200px;
+        gap: 20px;
+    }
+
+    .descripcion h1, #nuestrosObjetivos, .objetivos-especificos h2{
+        font-size: 30px;
+    }
+}

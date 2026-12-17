@@ -1,0 +1,164 @@
+﻿.vision-mision{
+    background: linear-gradient(180deg, #fff8f4 0%, #fff1ea 100%);
+}
+
+.vision-mision-title{
+    background: transparent;
+    align-items: center;
+    text-align: center;
+    padding: 56px 24px 20px;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.vision-mision-title::before{
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(212, 84, 28, 0.07);
+    top: -90px;
+    left: -70px;
+    pointer-events: none;
+}
+
+.vision-mision-title::after{
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(47, 64, 144, 0.05);
+    bottom: -60px;
+    right: -40px;
+    pointer-events: none;
+}
+
+.vision-mision-title h1{
+    font-size: 50px;
+    color: #2F4090;
+    padding: 0 30px;
+    margin: 0;
+    font-family: 'Fraunces', serif;
+    position: relative;
+    display: inline-block;
+}
+
+.vision-mision-title h1::after{
+    content: "";
+    display: block;
+    width: 72px;
+    height: 4px;
+    background: linear-gradient(90deg, #F28A5B, #D4541C);
+    border-radius: 999px;
+    margin: 14px auto 0;
+}
+
+.vision-mision-title p{
+    margin: 16px auto 0;
+    color: #5c5a62;
+    font-size: 20px;
+    padding: 0 30px;
+    font-family:'Nunito Sans', sans-serif;
+    line-height: 1.75;
+    max-width: 820px;
+    position: relative;
+}
+
+.vision-mision-info{
+    padding: 30px 12% 50px;
+    gap: 40px;
+    margin-top: 0;
+}
+
+.vision-mision-div{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 40px;
+}
+
+.vision-mision-info img{
+    max-width: 46%;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.vision-mision-text{
+    display: flex;
+    flex-direction: column;
+    padding-left: 6%;
+    gap: 10px;
+}
+
+.badge {
+    align-self: flex-start;
+    background-color: #e0e7ff;
+    color: #5555ff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 1.3rem;
+    margin-bottom: .5rem;
+    font-family:'Nunito Sans', sans-serif;
+}
+
+.vision-mision-text h2{
+    font-size: 35px;
+    margin: 0;
+}
+
+.vision-mision-text p{
+    font-size:1.1rem;
+    line-height:1.8;
+    font-family:'Montserrat',sans-serif;
+}
+
+
+@media screen and (max-width: 1306px){
+    .vision-mision-div{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .vision-mision-info img{
+        max-width: 100%;
+        border-radius: 5px;
+    }
+
+    .vision-mision-text{
+        padding-left: 0;
+    }
+
+    .vision-mision-text p{
+        font-size: 19px;
+    }
+
+    .vision-mision-text h2{
+        font-size: 30px;
+    }
+}
+
+
+
+@media screen and (max-width: 445px) {
+    .vision-mision-title{
+        padding: 40px 16px 34px;
+    }
+
+    .vision-mision-title h1{
+        font-size: 30px;
+        padding: 0 10px;
+    }
+
+    .vision-mision-title p{
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 17px;
+    }
+}
